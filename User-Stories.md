@@ -9,30 +9,35 @@
   * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
   * So that I can try again without needing to refill forms I entered valid data into.
 
-## Images
+## Events
 * As an authorized user, I can:
-  * View all posts from my following. 
-  * Create new post with captions and hashtags. 
-    * By clicking the `Create new post` button in the top navigation bar, a form should pop up. 
-    * Upload images from computer(required), optional to fill out captions and hashtags.
-    * A new post should be created by clicking submit button. 
-  * Edit an existed post.
-    * Edit button should be accessed in my_profile page, beside each post.
-    * By clicking edit button, a form with current image_url, captions and hashtags will pop up.
-    * All fields in the form is editable. User can replace new image, edit captions or hashtags.
-    * After editing, the post get updated by clicking update button.
-  * Delete an existed post.
-    * Delete button should be accessed in my_profile page, beside each post.
-    * By clicking delete button, the specified post should be deleted from database.
-* As a general user, I can:
-  * View all post reversely ordered by time sequence.
-## Comments
+  * View all events.
+    * There is a calendar board on the home page. 
+    * All the events of mine displayed on the board, distinguished by difference color.
+  * Create new event. 
+    * By clicking the `Create event` button in the home page, a form should pop up. 
+    * The form has theme field.
+    * The form has start time field.
+    * The form has end time field.
+    * The form has city field.
+    * The form has state field.
+    * A new event should be created by clicking submit button. 
+  * Edit an existed event.
+    * Edit button should be accessed in view event detail modal.
+    * User can click the edit button.
+    * All fields in the event detail page is editable. 
+    * User can change start time, end time, city, state and theme.
+    * After editing, the event get updated by clicking update button.
+  * Delete an existed event.
+    * Delete button should be accessed in view event detail modal.
+    * By clicking delete button, the specified event should be deleted from database.
+## RSVP
 * As a logged in user, I can:
-  * Read all comments on an image
-    * When I click on an image, the comments of the image are displayed on a panel to the right of the image
-  * Write a comment on an image
-    * When I click on an image, I can write a comment in the input field located at the bottom of the comments panel
-    * I can post my comment by clicking on the Post button on the right end of the comment input field
+  * View all my rsvp on the calendar
+    * Every rsvp should display on the calendar board, distinguished by difference color.
+  * Create a new rsvp:
+    * When I click on an event, I can register that event by click RSVP button.
+    * I should 
   * Edit a comment on an  image:
     * When I click on the Edit button below the comment, an edit box/modal opens with the comment in it for editing
   * Delete my comment from an image
