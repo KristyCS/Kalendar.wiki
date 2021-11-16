@@ -8,4 +8,5 @@ This is the list of user stories and their respective acceptance criteria.
 
 ## [Database Schema](https://github.com/KristyCS/Kalendar/wiki/Database-Schema)
 ## [API-Routes](https://github.com/KristyCS/Kalendar/wiki/API-Routes)
+## [Front-End-Routes](https://github.com/KristyCS/Kalendar/wiki/Front-End-Routes)
 ## [Wire Frames](https://github.com/KristyCS/Kalendar/wiki/Wire-Frames)
