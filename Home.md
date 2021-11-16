@@ -8,5 +8,4 @@ This is the list of user stories and their respective acceptance criteria.
 
 ## [Database Schema](https://github.com/KristyCS/Kalendar/wiki/Database-Schema)
 
-
-## [AWS Notes](https://github.com/KristyCS/Foodstagram/wiki/AWS-Notes)
+## [Wire Frames](https://github.com/KristyCS/Kalendar/wiki/Wire-Frames)
