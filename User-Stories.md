@@ -40,37 +40,25 @@
     * I should choose a status of my rsvp. The status can be maybe, no or yes. 
   * Edit a rsvp:
     * When I click on the Edit button on event detail modal, I can click the edit button.
-  * Delete my comment from an image
-    * When I click on the Delete button below the comment, the comment should be permanently removed from the image		
-  * Delete another user's comment from my image
-    * When I click on the Delete button below the comment, the comment should be permanently removed from the image
-  * Like a comment on an image
-    * When I click on the heart button to the right of the comment, its color should change to red, indicating that I have liked the comment
-      * The total number of likes for the comment should increase by 1
-  * Remove my like from a comment 
-    * When I click on the red-colored heart button to the right of the comment, its color should change to white, indicating that I have removed my like from the comment
-      * The total number of likes for the comment should decrease by 1
+    * I can change my status of rsvp.
+    * The status of this rsvp can changed when I click the update button.
 
-## Likes
+## Photos
 
 * As an unregistered user 
-  * I would like to see posts with a ‘like’ counter to know how much recognition and traction the post has gotten.
+  * I would like to view all photos of events as well as comments in the event detail page.
 * As a registered user
-  * I want to see specific users that liked what content if I choose to do so
-  * I should be able to give a content my seal of approval or like through a visible button close to the post interaction area.
-  * If I accidentally liked a content I want to be able to remove my like making my like a unique count.
+  * I can upload photos to the event I host or participant.
 
+## Searching
 
-## Following
-
-* As a registered user 
-  * I want the option to follow other users. 
-     * Clicking on a users follow button will follow that user.
-     * Once a user is followed any new post made by them will appear on my Photo Feed. 
+* As an unregistered user
+  * I can search all events by city name.
+     * Clicking on the searching bar in the searching page.
+     * Type in the city name I want to search, then click return button
+     * All the events hosted at that city should displayed on the webpage.
+  * I can search all events by theme.
+     * Clicking on the searching bar in the searching page.
+     * Type in the theme I want to search, then click return button
+     * All the events with that theme should displayed on the webpage.
  
-
-
-## Photo Feed
-
-* As a registered user, I want posts made by anyone that I am following to populate my Photo Feed. 
-   * Selecting a photo from my feed will give me options to like or comment.
