@@ -37,9 +37,9 @@
     * Every rsvp should display on the calendar board, distinguished by difference color.
   * Create a new rsvp:
     * When I click on an event, I can register that event by click RSVP button.
-    * I should 
-  * Edit a comment on an  image:
-    * When I click on the Edit button below the comment, an edit box/modal opens with the comment in it for editing
+    * I should choose a status of my rsvp. The status can be maybe, no or yes. 
+  * Edit a rsvp:
+    * When I click on the Edit button on event detail modal, I can click the edit button.
   * Delete my comment from an image
     * When I click on the Delete button below the comment, the comment should be permanently removed from the image		
   * Delete another user's comment from my image
